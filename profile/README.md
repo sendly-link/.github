@@ -13,8 +13,9 @@ message to up to 100 numbers in one call.
 |----------|------------|
 | Python 3.10+ | [python-client](https://github.com/sendly-link/python-client) |
 | PHP 8.2+ | [php-client](https://github.com/sendly-link/php-client) |
+| TypeScript / Node 18+ | [javascript-client](https://github.com/sendly-link/javascript-client) |
 
-Clients for TypeScript/Node, Java, C# and Bash are on the way.
+Clients for Java, C# and Bash are on the way.
 
 ### What every client has in common
 
