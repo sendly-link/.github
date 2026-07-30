@@ -12,8 +12,9 @@ message to up to 100 numbers in one call.
 | Language | Repository |
 |----------|------------|
 | Python 3.10+ | [python-client](https://github.com/sendly-link/python-client) |
+| PHP 8.2+ | [php-client](https://github.com/sendly-link/php-client) |
 
-Clients for TypeScript/Node, PHP, Java, C# and Bash are on the way.
+Clients for TypeScript/Node, Java, C# and Bash are on the way.
 
 ### What every client has in common
 
